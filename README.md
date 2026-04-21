@@ -20,7 +20,7 @@ Follow these steps to run the project locally:
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/vehicle-rental-app.git
+git clone https://github.com/Roopesh127/react-driving-vehicle-assignment
 
 # Navigate to project folder
 cd vehicle-rental-app
