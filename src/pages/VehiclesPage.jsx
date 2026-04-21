@@ -1,4 +1,3 @@
-// pages/VehiclesPage.jsx
 import React, { useState } from 'react';
 import { Search, SlidersHorizontal, X } from 'lucide-react';
 import VehicleCard from '../components/vehicles/VehicleCard';
