@@ -1,0 +1,192 @@
+/* components/booking/BookingModal.css */
+.booking-modal {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  width: 100%;
+  max-width: 540px;
+  box-shadow: var(--shadow-elevated);
+  overflow: hidden;
+}
+
+.booking-modal__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 1.5rem 1.5rem 0;
+}
+
+.booking-modal__header h2 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.2rem;
+}
+
+.booking-modal__header p {
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+}
+
+.booking-modal__close {
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--color-text-muted);
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.booking-modal__close:hover {
+  color: var(--color-text);
+}
+
+.booking-modal__calendar {
+  padding: 1.25rem 1.5rem;
+}
+
+.booking-modal__month {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.booking-modal__dates {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.4rem;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.booking-modal__date-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.5rem 0.25rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface-2);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.booking-modal__date-btn:hover {
+  border-color: var(--color-primary);
+  background: var(--color-primary-glow);
+}
+
+.booking-modal__date-btn.selected {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+  box-shadow: 0 2px 12px var(--color-primary-glow);
+}
+
+.booking-modal__date-day {
+  font-size: 0.6rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  letter-spacing: 0.04em;
+}
+
+.booking-modal__date-btn.selected .booking-modal__date-day {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.booking-modal__date-num {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.booking-modal__summary {
+  margin: 0 1.5rem;
+  padding: 0.85rem 1.1rem;
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.booking-modal__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  padding: 1.25rem 1.5rem;
+  border-top: 1px solid var(--color-border);
+  margin-top: 1.25rem;
+}
+
+/* Confirmed state */
+.booking-modal__confirmed {
+  padding: 2.5rem 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.booking-modal__check {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(6, 214, 160, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-success);
+  animation: pop 0.4s ease;
+}
+
+@keyframes pop {
+  0% { transform: scale(0); opacity: 0; }
+  70% { transform: scale(1.15); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.booking-modal__confirmed h2 {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.booking-modal__confirmed p {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+.booking-modal__sub {
+  font-size: 0.85rem !important;
+}
+
+.booking-modal__confirmed-actions {
+  margin-top: 0.5rem;
+}
+
+.spin {
+  animation: spin 0.7s linear infinite;
+}
+
+@media (max-width: 480px) {
+  .booking-modal__dates {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}

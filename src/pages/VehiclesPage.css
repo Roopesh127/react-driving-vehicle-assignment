@@ -1,0 +1,121 @@
+/* pages/VehiclesPage.css */
+.vehicles-page {
+  padding-top: calc(var(--header-height) + 2.5rem);
+  padding-bottom: 4rem;
+  min-height: 100vh;
+}
+
+.vehicles-page__header {
+  margin-bottom: 1.5rem;
+}
+
+.vehicles-page__toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.vehicles-page__search {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  padding: 0 1rem;
+  flex: 1;
+  min-width: 200px;
+  transition: border-color var(--transition-fast);
+}
+
+.vehicles-page__search:focus-within {
+  border-color: var(--color-primary);
+}
+
+.vehicles-page__search svg {
+  color: var(--color-text-dim);
+  flex-shrink: 0;
+}
+
+.vehicles-page__search input {
+  flex: 1;
+  background: none;
+  border: none;
+  outline: none;
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  padding: 0.65rem 0;
+}
+
+.vehicles-page__clear-input {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  padding: 0;
+}
+
+.vehicles-page__controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.vehicles-page__toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  cursor: pointer;
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+}
+
+.vehicles-page__toggle input { accent-color: var(--color-primary); }
+
+.vehicles-page__sort {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  padding: 0.5rem 0.9rem;
+  color: var(--color-text-muted);
+  font-size: 0.88rem;
+}
+
+.vehicles-page__sort select {
+  background: none;
+  border: none;
+  outline: none;
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+
+.vehicles-page__sort select option {
+  background: var(--color-surface-2);
+}
+
+.vehicles-page__empty,
+.vehicles-page__error {
+  text-align: center;
+  padding: 4rem 0;
+  color: var(--color-text-muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+@media (max-width: 600px) {
+  .vehicles-page__toolbar { flex-direction: column; align-items: stretch; }
+  .vehicles-page__search { min-width: unset; }
+}
